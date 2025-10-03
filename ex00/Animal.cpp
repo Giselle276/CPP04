@@ -6,7 +6,7 @@
 /*   By: gmaccha- <gmaccha-@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/24 13:38:13 by gmaccha-          #+#    #+#             */
-/*   Updated: 2025/09/25 11:33:02 by gmaccha-         ###   ########.fr       */
+/*   Updated: 2025/10/03 12:51:00 by gmaccha-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,7 @@ Animal::Animal(void): _type("(undefined)")
 
 Animal::Animal(std::string const &type): _type(type)
 {
-	std::cout << CYAN << "[Animal] " << this->_type << "has been constructed" << RESET << std::endl;
+	std::cout << CYAN << "[Animal] " << this->_type << " has been constructed" << RESET << std::endl;
 }
 
 Animal::Animal(const Animal &copy)
@@ -42,7 +42,7 @@ Animal &Animal::operator=(const Animal &copy)
 
 Animal :: ~Animal()
 {
-	std::cout << RED << "An Animal of type: " << _type << " has been destrooyyed" << RESET << std::endl;
+	std::cout << RED << "An Animal of type: " << _type << " has been destroyed" << RESET << std::endl;
 }
 
 std::string const &Animal::getType(void) const
@@ -57,5 +57,5 @@ void Animal::setType(const std::string &type)
 
 void Animal::makeSound(void) const
 {
-	std::cout << BLUE << "An animal has made a sound" << RESET << std::endl;
+	std::cout << BLUE << "An Animal has made a sound" << RESET << std::endl;
 }

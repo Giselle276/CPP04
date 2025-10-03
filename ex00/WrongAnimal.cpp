@@ -6,7 +6,7 @@
 /*   By: gmaccha- <gmaccha-@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/25 13:06:59 by gmaccha-          #+#    #+#             */
-/*   Updated: 2025/09/25 13:20:01 by gmaccha-         ###   ########.fr       */
+/*   Updated: 2025/10/03 12:48:32 by gmaccha-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 WrongAnimal::WrongAnimal(void): _type("(undefined)")
 {
-	std::cout << CYAN << "[Wronganimal] constructed with default constructor" << RESET << std::endl;
+	std::cout << CYAN << "[WrongAnimal] constructed with default constructor" << RESET << std::endl;
 }
 
 WrongAnimal::WrongAnimal(std::string const &type): _type(type)
